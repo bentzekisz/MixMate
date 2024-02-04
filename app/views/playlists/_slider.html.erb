@@ -3,7 +3,7 @@
 
     <div id="songCarousel" class="carousel slide">
       <div class="carousel-inner">
-        <% @playlist_songs.each_with_index do |playlist_song, index| %>
+        <% @playlist_songs.order(:position).each_with_index do |playlist_song, index| %>
           <div class="carousel-item <%= 'active' if index.zero? %>">
             <div class="d-flex align-items-center justify-content-center mt-3 text-left">
               <div class ="text-left">
